@@ -1,41 +1,95 @@
-doc "Awesome Name" {
+doc "Awesome ChatGPT Prompts" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality ChatGPT prompts for productivity, creativity, learning, development, and fun.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | ChatGPT prompts can dramatically enhance how you interact with language models. This list is for developers, creators, researchers, students, marketers, and curious minds seeking to make the most out of ChatGPT.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Productivity & Organization" {
+    | - **"Act as a productivity coach"** – Help me prioritize my tasks and schedule the day using Eisenhower Matrix.
+    | - **"Summarize this text for a meeting"** – Condense input into bullet points and action items.
+    | - **"Create a daily planner"** – Build a to-do list based on my goals, habits, and calendar input.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Writing & Creativity" {
+    | - **"Act as a novelist"** – Generate story ideas, plots, or characters for a sci-fi book.
+    | - **"Improve this paragraph"** – Suggest stronger word choices and sentence structure.
+    | - **"Generate metaphor-rich poetry"** – Create poetic verses inspired by a theme or topic.
+  }
+
+  section "Learning & Study" {
+    | - **"Explain this like I'm 5"** – Simplify technical or scientific concepts for beginner understanding.
+    | - **"Create a flashcard deck"** – Generate question-answer pairs for study on any topic.
+    | - **"Quiz me on this topic"** – Ask progressively harder questions to test understanding.
+  }
+
+  section "Programming & Development" {
+    | - **"Act as a code reviewer"** – Review this Python function for clarity and performance.
+    | - **"Write a script that does X"** – Generate code for specific use cases across languages.
+    | - **"Explain this algorithm step-by-step"** – Break down and teach complex code logic.
+  }
+
+  section "Business & Marketing" {
+    | - **"Act as a content strategist"** – Generate blog post ideas and outlines for a niche.
+    | - **"Create a product launch plan"** – Outline messaging, channels, and timeline.
+    | - **"Summarize this market report"** – Condense long PDFs into business insights.
+  }
+
+  section "Design & UX" {
+    | - **"Act as a UX researcher"** – Suggest usability testing questions and goals.
+    | - **"Design a landing page layout"** – Generate wireframe ideas in text format.
+    | - **"Explain color psychology in branding"** – Provide insights for visual design choices.
+  }
+
+  section "Career & Job Search" {
+    | - **"Act as a career advisor"** – Help me explore roles based on my background and interests.
+    | - **"Improve my resume bullet points"** – Rewrite for clarity, action, and impact.
+    | - **"Practice interview questions"** – Simulate behavioral and technical interviews.
+  }
+
+  section "Life Advice & Coaching" {
+    | - **"Act as a therapist"** – Help me talk through a difficult personal situation.
+    | - **"Generate affirmations for confidence"** – Create motivational prompts and mantras.
+    | - **"Help me set realistic goals"** – Create SMART goals based on personal inputs.
+  }
+
+  section "Games & Fun" {
+    | - **"Act as a dungeon master"** – Run a short D&D adventure in chat.
+    | - **"Generate trivia questions"** – Create a 5-round trivia game with varying topics.
+    | - **"Play 20 questions with me"** – Choose an object and let me guess it.
+  }
+
+  section "Prompt Engineering Tools" {
+    | - [PromptHero](https://prompthero.com/) – Find prompt templates for AI tools.
+    | - [FlowGPT](https://flowgpt.com/) – Community-shared ChatGPT prompts by category.
+    | - [PromptBase](https://promptbase.com/) – Buy and sell optimized AI prompts.
+    | - [AIPRM for ChatGPT](https://www.aiprm.com/) – Chrome extension offering SEO and marketing prompts.
+  }
+
+  section "Collections & Prompt Libraries" {
+    | - [Awesome ChatGPT Prompts (f/awesome-chatgpt-prompts)](https://github.com/f/awesome-chatgpt-prompts) – A huge collection of ChatGPT prompt examples for diverse use cases.
+    | - [OpenPromptLibrary](https://github.com/openai/openai-cookbook/blob/main/examples/OpenPromptLibrary.md) – Prompt examples from OpenAI’s community and cookbook.
+    | - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) – Comprehensive guide to prompt techniques and examples.
+    | - [LearnPrompting](https://learnprompting.org/) – Free resource for mastering prompt design.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Prompt Engineering](https://github.com/brandonhimpfen/awesome-prompt-engineering)**
+    | - **[Awesome ChatGPT](https://github.com/brandonhimpfen/awesome-chatgpt)**
+    | - **[Awesome LLMOps](https://github.com/brandonhimpfen/awesome-llmops)**
+    | - **[Awesome OpenAI](https://github.com/brandonhimpfen/awesome-openai)**
+    | - **[Awesome Generative AI](https://github.com/brandonhimpfen/awesome-generative-ai)**
   }
 
   section "Contribute" {
@@ -45,17 +99,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
