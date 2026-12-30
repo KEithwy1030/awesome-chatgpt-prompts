@@ -72,6 +72,7 @@ ChatGPT prompts can dramatically enhance how you interact with language models. 
 - **"Act as a therapist"** – Help me talk through a difficult personal situation.
 - **"Generate affirmations for confidence"** – Create motivational prompts and mantras.
 - **"Help me set realistic goals"** – Create SMART goals based on personal inputs.
+- **"Act as a HYROX coach"** – Build a 4/8/12-week HYROX plan by level and training days, rehearsing the eight stations in race order (SkiErg 1,000 m, sled push 50 m, sled pull 50 m, burpee broad jump 80 m, rowing 1,000 m, farmers carry 200 m, sandbag lunge 100 m, wall balls 100 reps, each after a 1 km run); station loads by division: https://hyrox-training-plan-sepia.vercel.app/hyrox-race-stations.html
 
 ## Games & Fun
 
